@@ -1,1 +1,0 @@
-Projektna dokumentacija za študentski projekt pri UE Projektni praktikum.
