@@ -19,7 +19,8 @@ To dosežemo s spletno stranjo, kjer prikažemo zemljevid Maribora. Tukaj si lah
 Za aplikacijo smo predpostavili, da ima zemljevid Maribora. Spletna stran ima tudi vmesnik, kjer si lahko uporabnik sam izbere dirkališče. Poleg tega smo na vmesnik dodali tudi vremensko napoved za prihodnje tri dni.
 
 # Sistemske funkcije in zahteve
-## Spletna stran mora prikazati zemljevid Maribora in ob zemljevidu vremensko napoved. Na zemljevidu lahko uporabnik izbere pot, ki postane »dirkališče«.
+## Funkcionalne zahteve
+Spletna stran mora prikazati zemljevid Maribora in ob zemljevidu vremensko napoved. Na zemljevidu lahko uporabnik izbere pot, ki postane »dirkališče«.
 
 ## Zahteve za zunanji vmesnik
 Uporabnik lahko zemljevid prosto premika, približuje in oddaljuje bližino pogleda. Uporabnik ima možnost s pomočjo miške izbrati posamezne odseke ceste oziroma dirkališča. Vmesnik zagotavlja tudi opcijo shranjevanja in kasnejšega spreminjanja ustvarjenih dirkališč.
