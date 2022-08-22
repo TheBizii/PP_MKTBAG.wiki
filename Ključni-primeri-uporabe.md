@@ -1,21 +1,31 @@
-# Uporaba kot ljubitelj Formule 1
+# Ustvarjanje novega dirkališča
 
-Spletna aplikacija je bila primarno zasnovana za vse ljubitelje Formule 1 in ostalih motošportov. Tak uporabnik lahko aplikacijo uporablja za predogled steze prihajajočih dirk. Hkrati lahko na enakem prikazu vidi še kakšno bo vreme na dan dirke. Za predogled mu je na voljo več "layout-ov", ki so predpripravljeni s strani administratorjev spletne aplikacije.
+Spletna aplikacija uporabnikom omogoča ustvarjanje svojih lastnih dirkališč. To storimo tako, da najprej obiščemo spletno aplikacijo, lahko pa jo vzpostavimo tudi lokalno. Navodila za vzpostavitev so na voljo [tukaj](https://github.com/TheBizii/PP_MKTBAG/wiki/Navodila-za-namestitev-in-prijavo-v-sistem).
 
-![](https://imgur.com/UqoH4iO.png)
+Ob zagonu oziroma obisku spletne aplikacije se nam odpre stran, ki je prikazana na spodnji sliki. 
 
-Steza se uporabniku nato izriše na zemljevidu.
+![](https://imgur.com/WWEXqdP.png)
 
-![](https://imgur.com/cKgbR7B.png)
+Uporabnik lahko za ustvarjanje lastnega dirkališča uporablja interaktivni zemljevid. Najprej se je treba odločiti za lokacijo dirkališča, saj bo za označitev odsekov dirkališča potrebno cesto približati. To storimo z drsečim gumbom na miški oziroma z gumbi plus in minus v levem zgornjem kotu zemljevida.
 
-Uporabnik bo tako lahko natančno videl potek steze. Če bi se udeležil dirke, bi se lahko s pomočjo aplikacije tudi odločil o najbolj primerni lokaciji za spremljanje.
+![](https://imgur.com/FqO36w2.png)
 
-Vmesnik omogoča tudi ustvarjanje novih dirkališč, ki jih lahko uporabnik nato shrani.
+Dirkališče nato ustvarimo tako, da kliknemo na odsek ceste. Izbran odsek se bo obarval rdeče zaradi boljše vidljivosti. Vse naslednje odseke lahko izberemo tako, da poleg klika držimo še tipko Shift.
 
-# Uporaba kot sponzor dirke
+![](https://imgur.com/BuaiiBj.png)
 
-Podjetja, ki bi želela dirko sponzorirati, lahko s pomočjo aplikacije predvidijo najboljšo lokacijo za postavitev svojih plakatov. S tem si lahko zagotovijo čim boljšo vidnost svojih oglasov. Postopek uporabe je za sponzorje enak zgoraj opisanemu.
+# Pregled že obstoječih dirkališč
 
-V prihodnje bi aplikacija lahko podpirala tudi objavljanje oglasov. V ta namen je podjetjem omogočena registracija računa.
+Aplikacija omogoča pregled že vnaprej pripravljenih dirkališč. S klikom na enega izmed layout-ov se nam na zemljevidu izriše dirkališče.
 
-![](https://imgur.com/tjfGT54.png)
+![](https://imgur.com/ejxxcMG.png)
+
+# Ustvarjanje računa
+
+Uporabniški računi so primarno namenjeni administratorjem in uporabnikom, ki bi želeli lastna dirkališča shraniti za nadaljno uporabo. Registracijo novega uporabniškega računa opravimo z izpolnitvijo obrazca za registracijo.
+
+![](https://imgur.com/HlOWjkd.png)
+
+Nato se lahko z istimi podatki prijavimo v spletno aplikacijo.
+
+![](https://imgur.com/icVlt3W.png)
