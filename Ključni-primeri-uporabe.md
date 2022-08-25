@@ -29,3 +29,21 @@ Uporabniški računi so primarno namenjeni administratorjem in uporabnikom, ki b
 Nato se lahko z istimi podatki prijavimo v spletno aplikacijo.
 
 ![](https://imgur.com/icVlt3W.png)
+
+# Izvoz lastnih dirkališč
+
+Ko uporabnik ustvari dirkališče, ga lahko za poznejšo rabo izvozi v format geojson.
+
+![](https://i.imgur.com/obZZixC.png)
+
+Izvoz se sproži s klikom na gumb "Export". Uporabnik nato izbere lokacijo na disku, kamor želi datoteko shraniti.
+
+![](https://i.imgur.com/vPIWlHE.png)
+
+# Uvoz dirkališča z diska
+
+Uporabnik lahko po izvozu dirkališča le-tega ponovno uvozi s klikom na gumb "Choose file...". Ob uvozu se bodo na trenutno izbrano postavitev dodale ceste iz uvožene datoteke. To pomeni, da bodo predhodno označene ceste postale del novega dirkališča, kar prikazujejo spodaj podane slike.
+
+![](https://i.imgur.com/obZZixC.png)
+
+![](https://i.imgur.com/qxlvR3E.png)
